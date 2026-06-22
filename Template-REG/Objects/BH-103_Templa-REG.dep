@@ -1,0 +1,4 @@
+Dependencies for Project 'BH-103', Target 'Templa-REG': (DO NOT MODIFY !)
+F (.\main.c)(0x69AEFD9D)(--c99 -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections-I.\RTE\_Templa-REG-ID:\profession\keil5\UV4\uv5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-ID:\profession\keil5\UV4\uv5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DSTM32F10X_HD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (stm32f10x.h)(0x69A80B22)
+F (.\startup_stm32f10x_hd.s)(0x559784E2)(--cpu Cortex-M3 --pd "__EVAL SETA 1" -g --apcs=interwork -I.\RTE\_Templa-REG-ID:\profession\keil5\UV4\uv5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include-ID:\profession\keil5\UV4\uv5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 524" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)

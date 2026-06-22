@@ -1,0 +1,64 @@
+#include "stm32f10x.h"                  // Device header
+#include "drv_led.h"
+#include "delay.h"
+#include "app.h"
+
+
+
+void Way_SetAndReset(void);
+void Way_Write(void);
+
+void LED_Test(void)
+{
+	LED_Init();
+	LED_ALL_OFF();
+	
+	while(1)
+	{
+#if 0
+		Way_SetAndReset();
+#else
+		Way_Write();
+#endif
+	}
+}
+
+
+void Way_SetAndReset(void)
+{
+		LED_R_Write(1);
+		LED_G_Write(1);
+		LED_B_Write(0);
+		Delay_ms(800);
+		
+		LED_R_Write(1);
+		LED_G_Write(0);
+		LED_B_Write(1);
+		Delay_ms(800);
+		
+		LED_R_Write(0);
+		LED_G_Write(1);
+		LED_B_Write(1);
+		Delay_ms(800);
+	
+}
+
+void Way_Write(void)
+{
+		LED_G_NO;
+		LED_R_NO;
+		LED_B_OFF;
+		Delay_ms(800);
+		
+		LED_G_NO;
+		LED_R_OFF;
+		LED_B_NO;
+		Delay_ms(800);
+		
+		LED_G_OFF;
+		LED_R_NO;
+		LED_B_NO;
+		Delay_ms(800);
+
+}
+
